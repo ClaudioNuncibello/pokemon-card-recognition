@@ -1,0 +1,92 @@
+card_id,number,name,supertype,subtypes,rarity,pokedex_ids,label,image
+sv6pt5-1,1,Joltik,Pokémon,Basic,Common,595,595,sv6pt5-1.png
+sv6pt5-2,2,Galvantula,Pokémon,Stage 1,Uncommon,596,596,sv6pt5-2.png
+sv6pt5-3,3,Rowlet,Pokémon,Basic,Common,722,722,sv6pt5-3.png
+sv6pt5-4,4,Dartrix,Pokémon,Stage 1,Common,723,723,sv6pt5-4.png
+sv6pt5-5,5,Decidueye,Pokémon,Stage 2,Uncommon,724,724,sv6pt5-5.png
+sv6pt5-6,6,Tapu Bulu,Pokémon,Basic,Rare,787,787,sv6pt5-6.png
+sv6pt5-7,7,Houndour,Pokémon,Basic,Common,228,228,sv6pt5-7.png
+sv6pt5-8,8,Houndoom,Pokémon,Stage 1,Common,229,229,sv6pt5-8.png
+sv6pt5-9,9,Falenaferrea,Pokémon,Basic|Future,Uncommon,994,994,sv6pt5-9.png
+sv6pt5-10,10,Horsea,Pokémon,Basic,Common,116,116,sv6pt5-10.png
+sv6pt5-11,11,Seadra,Pokémon,Stage 1,Common,117,117,sv6pt5-11.png
+sv6pt5-12,12,Kingdra-ex,Pokémon,Stage 2|ex,Double Rare,230,230,sv6pt5-12.png
+sv6pt5-13,13,Sneasel,Pokémon,Basic,Common,215,215,sv6pt5-13.png
+sv6pt5-14,14,Weavile,Pokémon,Stage 1,Uncommon,461,461,sv6pt5-14.png
+sv6pt5-15,15,Revavroom-ex,Pokémon,Stage 1|Tera|ex,Double Rare,966,966,sv6pt5-15.png
+sv6pt5-16,16,Drowzee,Pokémon,Basic,Common,96,96,sv6pt5-16.png
+sv6pt5-17,17,Hypno,Pokémon,Stage 1,Uncommon,97,97,sv6pt5-17.png
+sv6pt5-18,18,Duskull,Pokémon,Basic,Common,355,355,sv6pt5-18.png
+sv6pt5-19,19,Dusclops,Pokémon,Stage 1,Common,356,356,sv6pt5-19.png
+sv6pt5-20,20,Dusknoir,Pokémon,Stage 2,Rare,477,477,sv6pt5-20.png
+sv6pt5-21,21,Cresselia,Pokémon,Basic,Rare,488,488,sv6pt5-21.png
+sv6pt5-22,22,Sylveon,Pokémon,Stage 1,Uncommon,700,700,sv6pt5-22.png
+sv6pt5-23,23,Croagunk,Pokémon,Basic,Common,453,453,sv6pt5-23.png
+sv6pt5-24,24,Toxicroak,Pokémon,Stage 1,Common,454,454,sv6pt5-24.png
+sv6pt5-25,25,Ursaluna Luna Cremisi,Pokémon,Basic,Rare,901,901,sv6pt5-25.png
+sv6pt5-26,26,Alirasenti,Pokémon,Basic|Ancient,Uncommon,988,988,sv6pt5-26.png
+sv6pt5-27,27,Zubat,Pokémon,Basic,Common,41,41,sv6pt5-27.png
+sv6pt5-28,28,Golbat,Pokémon,Stage 1,Common,42,42,sv6pt5-28.png
+sv6pt5-29,29,Crobat,Pokémon,Stage 2,Uncommon,169,169,sv6pt5-29.png
+sv6pt5-30,30,Absol,Pokémon,Basic,Common,359,359,sv6pt5-30.png
+sv6pt5-31,31,Zorua,Pokémon,Basic,Common,570,570,sv6pt5-31.png
+sv6pt5-32,32,Zoroark,Pokémon,Stage 1,Rare,571,571,sv6pt5-32.png
+sv6pt5-33,33,Inkay,Pokémon,Basic,Common,686,686,sv6pt5-33.png
+sv6pt5-34,34,Malamar,Pokémon,Stage 1,Uncommon,687,687,sv6pt5-34.png
+sv6pt5-35,35,Yveltal,Pokémon,Basic,Uncommon,717,717,sv6pt5-35.png
+sv6pt5-36,36,Okidogi-ex,Pokémon,Basic|ex,Double Rare,1014,1014,sv6pt5-36.png
+sv6pt5-37,37,Munkidori-ex,Pokémon,Basic|ex,Double Rare,1015,1015,sv6pt5-37.png
+sv6pt5-38,38,Fezandipiti-ex,Pokémon,Basic|ex,Double Rare,1016,1016,sv6pt5-38.png
+sv6pt5-39,39,Pecharunt-ex,Pokémon,Basic|ex,Double Rare,1025,1025,sv6pt5-39.png
+sv6pt5-40,40,Genesect,Pokémon,Basic,Uncommon,649,649,sv6pt5-40.png
+sv6pt5-41,41,Cufant,Pokémon,Basic,Common,878,878,sv6pt5-41.png
+sv6pt5-42,42,Copperajah,Pokémon,Stage 1,Rare,879,879,sv6pt5-42.png
+sv6pt5-43,43,Varoom,Pokémon,Basic,Common,965,965,sv6pt5-43.png
+sv6pt5-44,44,Axew,Pokémon,Basic,Common,610,610,sv6pt5-44.png
+sv6pt5-45,45,Fraxure,Pokémon,Stage 1,Common,611,611,sv6pt5-45.png
+sv6pt5-46,46,Haxorus,Pokémon,Stage 2,Rare,612,612,sv6pt5-46.png
+sv6pt5-47,47,Kyurem,Pokémon,Basic,Uncommon,646,646,sv6pt5-47.png
+sv6pt5-48,48,Meowth,Pokémon,Basic,Common,52,52,sv6pt5-48.png
+sv6pt5-49,49,Persian,Pokémon,Stage 1,Common,53,53,sv6pt5-49.png
+sv6pt5-50,50,Eevee,Pokémon,Basic,Common,133,133,sv6pt5-50.png
+sv6pt5-51,51,Furfrou,Pokémon,Basic,Common,676,676,sv6pt5-51.png
+sv6pt5-52,52,Stufful,Pokémon,Basic,Common,759,759,sv6pt5-52.png
+sv6pt5-53,53,Bewear,Pokémon,Stage 1,Common,760,760,sv6pt5-53.png
+sv6pt5-54,54,Accademia di Notte,Trainer,Stadium,Uncommon,,none,sv6pt5-54.png
+sv6pt5-55,55,Mochi Soggiogante,Trainer,Pokémon Tool,Uncommon,,none,sv6pt5-55.png
+sv6pt5-56,56,Cassiopea,Trainer,Supporter,Uncommon,,none,sv6pt5-56.png
+sv6pt5-57,57,Perseveranza di Acromio,Trainer,Supporter,Uncommon,,none,sv6pt5-57.png
+sv6pt5-58,58,Laser Pericoloso,Trainer,Item|ACE SPEC,ACE SPEC Rare,9001,9001,sv6pt5-58.png
+sv6pt5-59,59,Arte Segreta di Nina,Trainer,Supporter,Uncommon,,none,sv6pt5-59.png
+sv6pt5-60,60,Area di Neutralizzazione,Trainer,Stadium|ACE SPEC,ACE SPEC Rare,,none,sv6pt5-60.png
+sv6pt5-61,61,Barella Notturna,Trainer,Item,Uncommon,9002,9002,sv6pt5-61.png
+sv6pt5-62,62,Poké Vitale A,Trainer,Item|ACE SPEC,ACE SPEC Rare,9003,9003,sv6pt5-62.png
+sv6pt5-63,63,Clessidra Energetica,Trainer,Pokémon Tool,Uncommon,,none,sv6pt5-63.png
+sv6pt5-64,64,Macchinazioni di Xante,Trainer,Supporter,Uncommon,,none,sv6pt5-64.png
+sv6pt5-65,65,Tapu Bulu,Pokémon,Basic,Illustration Rare,787,787,sv6pt5-65.png
+sv6pt5-66,66,Houndoom,Pokémon,Stage 1,Illustration Rare,229,229,sv6pt5-66.png
+sv6pt5-67,67,Horsea,Pokémon,Basic,Illustration Rare,116,116,sv6pt5-67.png
+sv6pt5-68,68,Duskull,Pokémon,Basic,Illustration Rare,355,355,sv6pt5-68.png
+sv6pt5-69,69,Dusclops,Pokémon,Stage 1,Illustration Rare,356,356,sv6pt5-69.png
+sv6pt5-70,70,Dusknoir,Pokémon,Stage 2,Illustration Rare,477,477,sv6pt5-70.png
+sv6pt5-71,71,Cresselia,Pokémon,Basic,Illustration Rare,488,488,sv6pt5-71.png
+sv6pt5-72,72,Munkidori,Pokémon,Basic,Illustration Rare,1015,1015,sv6pt5-72.png
+sv6pt5-73,73,Fezandipiti,Pokémon,Basic,Illustration Rare,1016,1016,sv6pt5-73.png
+sv6pt5-74,74,Okidogi,Pokémon,Basic,Illustration Rare,1014,1014,sv6pt5-74.png
+sv6pt5-75,75,Zorua,Pokémon,Basic,Illustration Rare,570,570,sv6pt5-75.png
+sv6pt5-76,76,Cufant,Pokémon,Basic,Illustration Rare,878,878,sv6pt5-76.png
+sv6pt5-77,77,Fraxure,Pokémon,Stage 1,Illustration Rare,611,611,sv6pt5-77.png
+sv6pt5-78,78,Persian,Pokémon,Stage 1,Illustration Rare,53,53,sv6pt5-78.png
+sv6pt5-79,79,Bewear,Pokémon,Stage 1,Illustration Rare,760,760,sv6pt5-79.png
+sv6pt5-80,80,Kingdra-ex,Pokémon,Stage 2|ex,Ultra Rare,230,230,sv6pt5-80.png
+sv6pt5-81,81,Revavroom-ex,Pokémon,Stage 1|Tera|ex,Ultra Rare,966,966,sv6pt5-81.png
+sv6pt5-82,82,Okidogi-ex,Pokémon,Basic|ex,Ultra Rare,1014,1014,sv6pt5-82.png
+sv6pt5-83,83,Munkidori-ex,Pokémon,Basic|ex,Ultra Rare,1015,1015,sv6pt5-83.png
+sv6pt5-84,84,Fezandipiti-ex,Pokémon,Basic|ex,Ultra Rare,1016,1016,sv6pt5-84.png
+sv6pt5-85,85,Pecharunt-ex,Pokémon,Basic|ex,Ultra Rare,1025,1025,sv6pt5-85.png
+sv6pt5-90,90,Okidogi-ex,Pokémon,Basic|ex,Special Illustration Rare,1014,1014,sv6pt5-90.png
+sv6pt5-91,91,Munkidori-ex,Pokémon,Basic|ex,Special Illustration Rare,1015,1015,sv6pt5-91.png
+sv6pt5-92,92,Fezandipiti-ex,Pokémon,Basic|ex,Special Illustration Rare,1016,1016,sv6pt5-92.png
+sv6pt5-93,93,Pecharunt-ex,Pokémon,Basic|ex,Special Illustration Rare,1025,1025,sv6pt5-93.png
+sv6pt5-95,95,Pecharunt-ex,Pokémon,Basic|ex,Hyper Rare,1025,1025,sv6pt5-95.png
+sv6pt5-96,96,Anfora Terrestre,Trainer,Item|Ancient,Hyper Rare,9004,9004,sv6pt5-96.png
