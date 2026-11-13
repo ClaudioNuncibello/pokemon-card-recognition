@@ -13,7 +13,7 @@ Cosa fa:
   4. scrive <out>/cards.csv: stesse righe e stesse label, con `name` = nome nella lingua scelta
 
 Esempio:
-    python fetch_tcgdex.py --src data/raw/sv6pt5 --out data/raw/sv6pt5_it --tcgdex-set sv06.5
+    python dataset/fetch_tcgdex.py --src data/raw/sv6pt5 --out data/raw/sv6pt5_it --tcgdex-set sv06.5
 """
 import argparse
 import csv

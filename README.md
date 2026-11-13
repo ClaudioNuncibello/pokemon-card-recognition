@@ -35,8 +35,8 @@ data/
     ├── manifest.csv                     una riga per immagine (percorso, split, carta, etichetta)
     ├── classes.json                     elenco classi, indici, nomi delle carte
     └── preview.jpg                      figura di esempio
-augment.py                               script che genera il dataset sintetico dalle carte sorgente
-fetch_tcgdex.py                          script che ha scaricato le immagini italiane da TCGdex
+dataset/augment.py                               script che genera il dataset sintetico dalle carte sorgente
+dataset/fetch_tcgdex.py                          script che ha scaricato le immagini italiane da TCGdex
 ```
 
 ## 2. Come trovare una vista
@@ -148,7 +148,7 @@ non dipende dal numero di processi (`--workers`).
 
 ```bash
 pip install opencv-python numpy
-python augment.py --raw data/raw/sv6pt5_it --out data/aug/sv6pt5 --per-card 100 --max-scale 0.85
+python dataset/augment.py --raw data/raw/sv6pt5_it --out data/aug/sv6pt5 --per-card 100 --max-scale 0.85
 ```
 
 Generato con Python 3.14, OpenCV 5.0.0, NumPy 2.5.4. Con altre versioni delle librerie (in particolare il codec JPEG)

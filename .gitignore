@@ -1,3 +1,7 @@
 .DS_Store
 venv/
 __pycache__/
+
+# foto reali dell'utente (solo valutazione) e risultati degli esperimenti: restano in locale
+data/real/
+runs/
