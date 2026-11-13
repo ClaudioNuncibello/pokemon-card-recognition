@@ -1,5 +1,8 @@
 # pokemon-card-recognition
 
+> **Sessioni future:** leggi `.claude/HANDOFF.md` (stato, decisioni, insidie, prossimi passi) e
+> `.claude/valutazione.md` (risultati e modello vincente; `runs/` è gitignored e può mancare).
+
 ## A cosa serve questa repo
 Qui si **addestrano, valutano e confrontano i modelli** che riconoscono una carta Pokémon a partire da
 un'immagine, per un gioco. La repo contiene anche il dataset sintetico e gli script che lo generano
@@ -11,8 +14,9 @@ dell'avversario). Se è una carta Pokémon, nel gioco compare quel Pokémon. Il 
 Pokémon, carte estranee o confidenza bassa.
 
 **Cosa si produce qui:**
-1. **Baseline B1, retrieval zero-shot**: DINOv2-S/14 congelato + similarità coseno con le 91 carte pulite,
-   poi mapping `card_id -> id Pokédex`. Non richiede training.
+1. **Baseline B1, retrieval con backbone congelato**: DINOv2-S/14 congelato + similarità coseno con una galleria
+   (le 91 carte pulite, oppure un prototipo per carta dalle viste di train), poi mapping `card_id -> id Pokédex`.
+   Nessun peso addestrato. Parametri e configurazione vincente: `.claude/valutazione.md`.
 2. **Baseline B2, linear probe**: DINOv2-S/14 congelato + sola testa lineare a 58 classi addestrata sul sintetico.
 3. **Baseline B3, fine-tuning completo**: CNN ImageNet (ConvNeXt-Tiny) con testa a 58 classi, tutti i pesi addestrati.
 4. **Valutazione comparabile** delle tre baseline (`evaluate.py`): stesse metriche, stessi dati.
