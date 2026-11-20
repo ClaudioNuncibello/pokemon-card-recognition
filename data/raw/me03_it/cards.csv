@@ -1,0 +1,125 @@
+card_id,number,name,supertype,subtypes,rarity,pokedex_ids,label,image
+me03-1,1,Spinarak,Pokémon,Base,Comune,167,167,me03-1.png
+me03-2,2,Ariados,Pokémon,Livello 1,Comune,168,168,me03-2.png
+me03-3,3,Shaymin,Pokémon,Base,Non comune,492,492,me03-3.png
+me03-4,4,Snivy,Pokémon,Base,Comune,495,495,me03-4.png
+me03-5,5,Servine,Pokémon,Livello 1,Comune,496,496,me03-5.png
+me03-6,6,Serperior,Pokémon,Livello 2,Rara,497,497,me03-6.png
+me03-7,7,Scatterbug,Pokémon,Base,Comune,664,664,me03-7.png
+me03-8,8,Spewpa,Pokémon,Livello 1,Comune,665,665,me03-8.png
+me03-9,9,Vivillon,Pokémon,Livello 2,Non comune,666,666,me03-9.png
+me03-10,10,Rowlet,Pokémon,Base,Comune,722,722,me03-10.png
+me03-11,11,Dartrix,Pokémon,Livello 1,Comune,723,723,me03-11.png
+me03-12,12,Decidueye-ex,Pokémon,Livello 2,Rara doppia,724,724,me03-12.png
+me03-13,13,Fletchinder,Pokémon,Livello 1,Comune,662,662,me03-13.png
+me03-14,14,Talonflame,Pokémon,Livello 2,Non comune,663,663,me03-14.png
+me03-15,15,Salandit,Pokémon,Base,Comune,757,757,me03-15.png
+me03-16,16,Salazzle-ex,Pokémon,Livello 1,Rara doppia,758,758,me03-16.png
+me03-17,17,Turtonator,Pokémon,Base,Non comune,776,776,me03-17.png
+me03-18,18,Seel,Pokémon,Base,Comune,86,86,me03-18.png
+me03-19,19,Dewgong,Pokémon,Livello 1,Rara,87,87,me03-19.png
+me03-20,20,Staryu,Pokémon,Base,Comune,120,120,me03-20.png
+me03-21,21,Mega Starmie-ex,Pokémon,Livello 1,Rara doppia,121,121,me03-21.png
+me03-22,22,Lapras-ex,Pokémon,Base,Rara doppia,131,131,me03-22.png
+me03-23,23,Amaura,Pokémon,Livello 1,Comune,698,698,me03-23.png
+me03-24,24,Aurorus,Pokémon,Livello 2,Rara,699,699,me03-24.png
+me03-25,25,Volcanion,Pokémon,Base,Non comune,721,721,me03-25.png
+me03-26,26,Shinx,Pokémon,Base,Comune,403,403,me03-26.png
+me03-27,27,Luxio,Pokémon,Livello 1,Non comune,404,404,me03-27.png
+me03-28,28,Luxray,Pokémon,Livello 2,Rara,405,405,me03-28.png
+me03-29,29,Dedenne,Pokémon,Base,Comune,702,702,me03-29.png
+me03-30,30,Clefairy,Pokémon,Base,Comune,35,35,me03-30.png
+me03-31,31,Mega Clefable-ex,Pokémon,Livello 1,Rara doppia,36,36,me03-31.png
+me03-32,32,Mawile,Pokémon,Base,Comune,303,303,me03-32.png
+me03-33,33,Espurr,Pokémon,Base,Comune,677,677,me03-33.png
+me03-34,34,Meowstic,Pokémon,Livello 1,Non comune,678,678,me03-34.png
+me03-35,35,Spritzee,Pokémon,Base,Comune,682,682,me03-35.png
+me03-36,36,Aromatisse,Pokémon,Livello 1,Non comune,683,683,me03-36.png
+me03-37,37,Nosepass,Pokémon,Base,Comune,299,299,me03-37.png
+me03-38,38,Probopass,Pokémon,Livello 1,Comune,476,476,me03-38.png
+me03-39,39,Hippopotas,Pokémon,Base,Comune,449,449,me03-39.png
+me03-40,40,Hippowdon,Pokémon,Livello 1,Non comune,450,450,me03-40.png
+me03-41,41,Landorus,Pokémon,Base,Rara,645,645,me03-41.png
+me03-42,42,Binacle,Pokémon,Base,Comune,688,688,me03-42.png
+me03-43,43,Barbaracle,Pokémon,Livello 1,Non comune,689,689,me03-43.png
+me03-44,44,Tyrunt,Pokémon,Livello 1,Comune,696,696,me03-44.png
+me03-45,45,Tyrantrum,Pokémon,Livello 2,Rara,697,697,me03-45.png
+me03-46,46,Hawlucha,Pokémon,Base,Comune,701,701,me03-46.png
+me03-47,47,Mega Zygarde-ex,Pokémon,Base,Rara doppia,718,718,me03-47.png
+me03-48,48,Gastly,Pokémon,Base,Comune,92,92,me03-48.png
+me03-49,49,Haunter,Pokémon,Livello 1,Comune,93,93,me03-49.png
+me03-50,50,Gengar,Pokémon,Livello 2,Rara,94,94,me03-50.png
+me03-51,51,Skorupi,Pokémon,Base,Comune,451,451,me03-51.png
+me03-52,52,Drapion,Pokémon,Livello 1,Non comune,452,452,me03-52.png
+me03-53,53,Yveltal-ex,Pokémon,Base,Rara doppia,717,717,me03-53.png
+me03-54,54,Chien-Pao,Pokémon,Base,Rara,1002,1002,me03-54.png
+me03-55,55,Mega Skarmory-ex,Pokémon,Base,Rara doppia,227,227,me03-55.png
+me03-56,56,Honedge,Pokémon,Base,Comune,679,679,me03-56.png
+me03-57,57,Doublade,Pokémon,Livello 1,Comune,680,680,me03-57.png
+me03-58,58,Aegislash,Pokémon,Livello 2,Non comune,681,681,me03-58.png
+me03-59,59,Klefki,Pokémon,Base,Comune,707,707,me03-59.png
+me03-60,60,Rattata,Pokémon,Base,Comune,19,19,me03-60.png
+me03-61,61,Raticate,Pokémon,Livello 1,Non comune,20,20,me03-61.png
+me03-62,62,Meowth-ex,Pokémon,Base,Rara doppia,52,52,me03-62.png
+me03-63,63,Snorlax,Pokémon,Base,Comune,143,143,me03-63.png
+me03-64,64,Bunnelby,Pokémon,Base,Comune,659,659,me03-64.png
+me03-65,65,Diggersby,Pokémon,Livello 1,Non comune,660,660,me03-65.png
+me03-66,66,Fletchling,Pokémon,Base,Comune,661,661,me03-66.png
+me03-67,67,Furfrou,Pokémon,Base,Comune,676,676,me03-67.png
+me03-68,68,Vecchio Fossilmascella,Allenatore,Strumento,Comune,,none,me03-68.png
+me03-69,69,Vecchio Fossilpinna,Allenatore,Strumento,Comune,,none,me03-69.png
+me03-70,70,Memoria Nucleare,Allenatore,Oggetto,Non comune,,none,me03-70.png
+me03-71,71,Martello Dirompente,Allenatore,Strumento,Comune,,none,me03-71.png
+me03-72,72,Ricerca di Energia,Allenatore,Strumento,Comune,,none,me03-72.png
+me03-73,73,Scaccia Energie,Allenatore,Strumento,Non comune,,none,me03-73.png
+me03-74,74,Pala Scavabuche,Allenatore,Strumento,Comune,,none,me03-74.png
+me03-75,75,Viola,Allenatore,Aiuto,Non comune,,none,me03-75.png
+me03-76,76,Arbitro,Allenatore,Aiuto,Non comune,,none,me03-76.png
+me03-77,77,Luminopoli,Allenatore,Stadio,Non comune,,none,me03-77.png
+me03-78,78,Pan di Lumi,Allenatore,Strumento,Non comune,,none,me03-78.png
+me03-79,79,Virgil,Allenatore,Aiuto,Non comune,,none,me03-79.png
+me03-80,80,Poké Ball,Allenatore,Strumento,Comune,,none,me03-80.png
+me03-81,81,Poké Pad,Allenatore,Strumento,Non comune,,none,me03-81.png
+me03-82,82,Acchiappa-Pokémon,Allenatore,Strumento,Comune,,none,me03-82.png
+me03-83,83,Pozione,Allenatore,Strumento,Comune,,none,me03-83.png
+me03-84,84,Incoraggiamento di Rina,Allenatore,Aiuto,Non comune,,none,me03-84.png
+me03-85,85,Tarragon,Allenatore,Aiuto,Non comune,,none,me03-85.png
+me03-86,86,Energia Grass Rigogliosa,Energia,Base,Rara,,none,me03-86.png
+me03-87,87,Energia Fighting Rocciosa,Energia,Base,Rara,,none,me03-87.png
+me03-88,88,Energia Psychic Telepatica,Energia,Base,Rara,,none,me03-88.png
+me03-89,89,Spewpa,Pokémon,Livello 1,Rara illustrazione,665,665,me03-89.png
+me03-90,90,Rowlet,Pokémon,Base,Rara illustrazione,722,722,me03-90.png
+me03-91,91,Talonflame,Pokémon,Livello 2,Rara illustrazione,663,663,me03-91.png
+me03-92,92,Aurorus,Pokémon,Livello 2,Rara illustrazione,699,699,me03-92.png
+me03-93,93,Dedenne,Pokémon,Base,Rara illustrazione,702,702,me03-93.png
+me03-94,94,Clefairy,Pokémon,Base,Rara illustrazione,35,35,me03-94.png
+me03-95,95,Espurr,Pokémon,Base,Rara illustrazione,677,677,me03-95.png
+me03-96,96,Probopass,Pokémon,Livello 1,Rara illustrazione,476,476,me03-96.png
+me03-97,97,Drapion,Pokémon,Livello 1,Rara illustrazione,452,452,me03-97.png
+me03-98,98,Doublade,Pokémon,Livello 1,Rara illustrazione,680,680,me03-98.png
+me03-99,99,Raticate,Pokémon,Livello 1,Rara illustrazione,20,20,me03-99.png
+me03-100,100,Decidueye-ex,Pokémon,Livello 2,Ultrarara,724,724,me03-100.png
+me03-101,101,Salazzle-ex,Pokémon,Livello 1,Ultrarara,758,758,me03-101.png
+me03-102,102,Mega Starmie-ex,Pokémon,Livello 1,Ultrarara,121,121,me03-102.png
+me03-103,103,Mega Clefable-ex,Pokémon,Livello 1,Ultrarara,36,36,me03-103.png
+me03-104,104,Mega Zygarde-ex,Pokémon,Base,Ultrarara,718,718,me03-104.png
+me03-105,105,Yveltal-ex,Pokémon,Base,Ultrarara,717,717,me03-105.png
+me03-106,106,Mega Skarmory-ex,Pokémon,Base,Ultrarara,227,227,me03-106.png
+me03-107,107,Meowth-ex,Pokémon,Base,Ultrarara,52,52,me03-107.png
+me03-108,108,Riciclaggio di Energia,Allenatore,Strumento,Ultrarara,,none,me03-108.png
+me03-109,109,Bosco della Vitalità,Allenatore,Stadio,Ultrarara,,none,me03-109.png
+me03-110,110,Viola,Allenatore,Aiuto,Ultrarara,,none,me03-110.png
+me03-111,111,Luminopoli,Allenatore,Stadio,Ultrarara,,none,me03-111.png
+me03-112,112,Virgil,Allenatore,Aiuto,Ultrarara,,none,me03-112.png
+me03-113,113,Poké Pad,Allenatore,Strumento,Ultrarara,,none,me03-113.png
+me03-114,114,Incoraggiamento di Rina,Allenatore,Aiuto,Ultrarara,,none,me03-114.png
+me03-115,115,Cenere magica,Allenatore,Strumento,Ultrarara,,none,me03-115.png
+me03-116,116,Tarragon,Allenatore,Aiuto,Ultrarara,,none,me03-116.png
+me03-117,117,Distintivo Meraviglioso,Allenatore,Strumento,Ultrarara,,none,me03-117.png
+me03-118,118,Mega Starmie-ex,Pokémon,Livello 1,Rara illustrazione speciale,121,121,me03-118.png
+me03-119,119,Mega Clefable-ex,Pokémon,Livello 1,Rara illustrazione speciale,36,36,me03-119.png
+me03-120,120,Mega Zygarde-ex,Pokémon,Base,Rara illustrazione speciale,718,718,me03-120.png
+me03-121,121,Meowth-ex,Pokémon,Base,Rara illustrazione speciale,52,52,me03-121.png
+me03-122,122,Viola,Allenatore,Aiuto,Rara illustrazione speciale,,none,me03-122.png
+me03-123,123,Incoraggiamento di Rina,Allenatore,Aiuto,Rara illustrazione speciale,,none,me03-123.png
+me03-124,124,Mega Zygarde-ex,Pokémon,Base,Mega Iper Raro,718,718,me03-124.png
