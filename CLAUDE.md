@@ -15,10 +15,10 @@ Pokémon, carte estranee o confidenza bassa.
 
 **Cosa si produce qui:**
 1. **Baseline B1, retrieval con backbone congelato**: DINOv2-S/14 congelato + similarità coseno con una galleria
-   (le 91 carte pulite, oppure un prototipo per carta dalle viste di train), poi mapping `card_id -> id Pokédex`.
+   (le carte pulite, oppure un prototipo per carta dalle viste di train), poi mapping `card_id -> id Pokédex`.
    Nessun peso addestrato. Parametri e configurazione vincente: `.claude/valutazione.md`.
-2. **Baseline B2, linear probe**: DINOv2-S/14 congelato + sola testa lineare a 58 classi addestrata sul sintetico.
-3. **Baseline B3, fine-tuning completo**: CNN ImageNet (ConvNeXt-Tiny) con testa a 58 classi, tutti i pesi addestrati.
+2. **Baseline B2, linear probe**: DINOv2-S/14 congelato + sola testa lineare a 68 classi addestrata sul sintetico.
+3. **Baseline B3, fine-tuning completo**: CNN ImageNet (ConvNeXt-Tiny) con testa a 68 classi, tutti i pesi addestrati.
 4. **Valutazione comparabile** delle tre baseline (`evaluate.py`): stesse metriche, stessi dati.
 5. **`predict.py`**: immagine -> id Pokédex + nome + confidenza, con soglia di rifiuto.
 6. Una **raccomandazione** per il gioco: quale baseline regge meglio sulle foto reali. L'utente **non aggiungerà
@@ -31,18 +31,20 @@ I dati in `data/raw` e `data/aug` sono **di sola lettura per gli script di ricon
 versione (commit dedicato, mai mescolato a modifiche del codice di riconoscimento). Per i dettagli completi
 leggi `README.md`. Riassunto:
 
-- Set unico: **Scarlatto e Violetto – Segreto Fiabesco** (TCGdex `sv06.5`), edizione **italiana**.
-- 91 carte sorgente (`data/raw/sv6pt5_it/`, PNG 600x825 + `cards.csv`) -> 9.100 immagini sintetiche
-  (`data/aug/sv6pt5/`, JPEG 256x360), 100 viste per carta, che simulano la scansione sul tavolo
+- Set unico: **Megaevoluzione – Equilibrio Perfetto** (sigla POR, TCGdex `me03`), edizione **italiana**. Sostituisce
+  il set precedente (Segreto Fiabesco `sv06.5`), le cui carte e augmentation sono nella cronologia git.
+- 124 carte sorgente (`data/raw/me03_it/`, PNG 600x825 + `cards.csv`) -> 12.400 immagini sintetiche previste
+  (`data/aug/me03/`, JPEG 256x360), 100 viste per carta. **Le augmentation non ci sono ancora**: quelle del vecchio
+  set sono state cancellate e le si rigenera con lo stile delle foto reali appena l'utente le ha. Simulano la scansione sul tavolo
   (prospettiva, rotazione, riflessi, sfondi da tavolo, blur leggero, 30% a testa in giù). Niente flip orizzontale.
-- **58 classi**: 53 Pokémon (etichetta = id Pokédex a 4 cifre, `0356`), 4 Oggetti (`9001`-`9004`), `none`
-  (8 carte Allenatore). Più carte dello stesso Pokémon (normale, ex, rare) stanno nella stessa classe.
+- **68 classi**: 67 Pokémon (91 carte; etichetta = id Pokédex a 4 cifre, `0121`), `none` (30 Allenatore + 3 Energia;
+  nessuna classe Oggetto `9xxx`: il set non ha ACE SPEC). Più carte dello stesso Pokémon (normale, ex, rare) stanno nella stessa classe.
 - Formato `ImageFolder`: `train|val|test/<classe>/<card_id>__<k>.jpg`. Il valore `k` della vista decide lo
   split: train 000-069, val 070-084, test 085-099. Usare **sempre** `class_to_idx` di `classes.json`.
 - `manifest.csv`: `path, split, card_id, label`. Attenzione: `label` è senza zeri (`41`), le cartelle hanno 4 cifre.
 - **Split per vista, non per carta**: ogni carta compare in train, val e test. Il test sintetico è quindi
   **ottimista**: misura "riconosco la stessa carta in condizioni nuove", non la generalizzazione al reale.
-- Classi **sbilanciate** nel train: da 70 immagini (una carta) a 560 (`none`). Gestirlo (pesi per classe o
+- Classi **sbilanciate** nel train: da 70 immagini (una carta) a 2.310 (`none`). Gestirlo (pesi per classe o
   campionamento bilanciato) e riportare metriche per classe, non solo l'accuratezza globale.
 - Tutto è **italiano**: non reintrodurre immagini, dati o script in inglese.
 
@@ -95,8 +97,10 @@ confusione sulle classi sbagliate più spesso, comportamento sulle carte `none` 
 - [x] Dataset italiano generato e pubblicato nella sua repo; repo del riconoscimento fusa nella repo del dataset (script in `riconoscimento/` e `dataset/`)
 - [x] 1. Ambiente: `venv` (Python 3.9.6), torch 2.8.0 + torchvision 0.23.0 con MPS, transformers 4.57.6;
       DINOv2-S da HuggingFace (`facebook/dinov2-small`, 22M parametri, batch 32 a 224 in 0,35 s su MPS)
-- [x] 2. B1, retrieval zero-shot (`runs/b1_dinov2s`): top-1 val 70,4% / test 69,9%, top-5 test 88,2%
-      (foto reali ancora da fare, vedi punto 3)
+- [x] 2. B1, retrieval zero-shot (`runs/b1_dinov2s`) sul **vecchio set** Segreto Fiabesco: top-1 val 70,4% / test 69,9%,
+      top-5 test 88,2%. Da rifare sul set Equilibrio Perfetto (nuove carte, niente più augmentation)
+- [x] 2b. Cambio set: Segreto Fiabesco -> Equilibrio Perfetto (POR), augmentation vecchie cancellate
+- [ ] 2c. Rigenerare `data/aug/me03/` con lo stile delle foto reali (dopo il punto 3)
 - [ ] 3. Foto reali in `data/real/` (a cura dell'utente) e primo test reale di B1
 - [ ] 4. B2 (linear probe su DINOv2-S): label smoothing, pesi per classe
 - [ ] 5. B3 (fine-tuning ConvNeXt-Tiny): label smoothing, pesi per classe

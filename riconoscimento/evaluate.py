@@ -1,5 +1,5 @@
 """Valutazione comune delle baseline (B1, B2, B3): legge i punteggi salvati in runs/<nome>/scores_<split>.npz
-e calcola le stesse metriche per tutte. Non sa nulla del modello: vede solo una matrice [immagini x 58 classi].
+e calcola le stesse metriche per tutte. Non sa nulla del modello: vede solo una matrice [immagini x N classi].
 
 Uso:
     venv/bin/python riconoscimento/evaluate.py --nome b1_dinov2s

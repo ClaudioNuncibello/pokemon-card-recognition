@@ -1,5 +1,9 @@
 # Valutazione: risultati e modello vincente (aggiornato 2026-11-13)
 
+> **Attenzione (2026-11-20): tutti i numeri qui sotto riguardano il VECCHIO set (Segreto Fiabesco, 91 carte, 58 classi)
+> e le sue augmentation, ora cancellate.** Il set attuale è Equilibrio Perfetto (POR, 124 carte, 68 classi) e va
+> rivalutato da zero quando ci sono dataset rigenerato e foto reali. Restano valide solo le indicazioni qualitative.
+
 Questo file conserva i risultati degli esperimenti, così `runs/` (gitignored, pesante) si può cancellare e la
 repo si può usare su altri dispositivi. Tutti i numeri sono **sul dataset sintetico**: le foto reali (`data/real/`)
 non esistono ancora, quindi **nessun risultato qui è una stima della qualità reale**. Il verdetto resta sul reale.

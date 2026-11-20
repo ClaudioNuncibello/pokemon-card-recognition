@@ -5,7 +5,7 @@ GALLERIA tramite similarità coseno. Il punteggio di una CLASSE è la similarit�
 di quella classe. Carta a testa in giù: la foto viene embeddata due volte (0° e 180°) e si tiene la similarità maggiore.
 
 Parametri che si possono combinare (i default sono la configurazione consigliata):
-  --galleria   pulite        le 91 carte pulite (B1 originale, zero-shot puro)
+  --galleria   pulite        le carte pulite (B1 originale, zero-shot puro)
                prototipi     un vettore per carta = media degli embedding delle sue viste sintetiche di train (default)
                proto+pulita  come prototipi, sommando anche la carta pulita
                max-viste     tutte le viste di train, punteggio = massimo
@@ -16,13 +16,13 @@ Parametri che si possono combinare (i default sono la configurazione consigliata
   --risoluzione ALTEZZA LARGHEZZA   ingresso del modello (default del modello; multipli della patch)
 Le foto reali (--split real) servono solo per valutare: non entrano mai nella galleria né nelle statistiche.
 
-Per riprodurre il B1 originale (zero-shot, 91 carte pulite):
+Per riprodurre il B1 originale (zero-shot, carte pulite):
     --galleria pulite --no-centra --bianca 0 --risoluzione 308 224
 
 Uso:
     venv/bin/python riconoscimento/retrieval.py --nome b1_dinov2s_proto --modello dinov2-small
 Modelli: dinov2-small, dinov2-base (HuggingFace transformers), dinov3-small, dinov3-base (timm).
-Salva in runs/<nome>/: config.json e scores_<split>.npz (punteggi [immagini x 58 classi], letti da evaluate.py).
+Salva in runs/<nome>/: config.json e scores_<split>.npz (punteggi [immagini x N classi], letti da evaluate.py).
 Nota: ogni lancio rifà gli embedding della galleria (con 448x322 e passo 3 sono circa 2.200 immagini).
 """
 import argparse
@@ -43,8 +43,8 @@ from torchvision import transforms
 from transformers import AutoModel
 
 RADICE = Path(__file__).resolve().parent.parent        # cartella della repo
-BASE_DATI = RADICE / "data" / "aug" / "sv6pt5"
-CARTE_PULITE = RADICE / "data" / "raw" / "sv6pt5_it"
+BASE_DATI = RADICE / "data" / "aug" / "me03"
+CARTE_PULITE = RADICE / "data" / "raw" / "me03_it"
 FOTO_REALI = RADICE / "data" / "real"
 
 # Per ogni modello: libreria, nome dei pesi, e dimensione di ingresso (altezza, larghezza).
@@ -222,13 +222,13 @@ def main():
     def embed_lista(voci):
         return torch.cat([embed(x) for x, _ in DataLoader(ListaImmagini(voci, trasf), batch_size=args.batch)])
 
-    # --- 1. Riferimenti: le 91 carte pulite -------------------------------------------------------
+    # --- 1. Riferimenti: le carte pulite -------------------------------------------------------
     with open(CARTE_PULITE / "cards.csv", newline="", encoding="utf-8") as f:
         carte = list(csv.DictReader(f))
     voci_rif = [(CARTE_PULITE / c["image"], class_to_idx[etichetta_a_cartella(c["label"])]) for c in carte]
     id_carte = np.array([c["card_id"] for c in carte])
-    classe_carta = np.array([cl for _, cl in voci_rif])      # classe di ciascuna delle 91 carte
-    rif = embed_lista(voci_rif)                               # [91, D]
+    classe_carta = np.array([cl for _, cl in voci_rif])      # classe di ciascuna carta
+    rif = embed_lista(voci_rif)                               # [carte, D]
     print("riferimenti:", tuple(rif.shape))
 
     # --- 2. Viste di train (una ogni `passo`): servono per galleria e statistiche. Mai val/test/reali ----

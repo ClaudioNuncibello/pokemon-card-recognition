@@ -1,10 +1,16 @@
-# Handoff per le sessioni future (aggiornato 2026-11-13)
+# Handoff per le sessioni future (aggiornato 2026-11-20)
 
 Leggi prima `CLAUDE.md` (regole, in particolare "le foto reali non si usano mai per addestrare") e `README.md`.
 I risultati degli esperimenti e il modello vincente sono in `.claude/valutazione.md`: `runs/` è gitignored e può
 mancare o essere stata cancellata, **non serve rifare gli esperimenti già descritti lì**.
 
 ## Stato in due righe
+**2026-11-20: cambio set.** Il set è ora **Megaevoluzione – Equilibrio Perfetto** (POR, TCGdex `me03`, 124 carte, 68 classi:
+67 Pokémon + `none`, niente Oggetti `9xxx`). Le augmentation del vecchio set Segreto Fiabesco sono **cancellate** (restano nella
+cronologia git, commit `0506f3f` e precedenti) e `data/aug/me03/` **non esiste ancora**: va generato con `augment.py` quando
+l'utente ha le foto reali, imitandone lo stile. Tutto ciò che segue su "91 carte / 58 classi / Segreto Fiabesco" e i numeri in
+`valutazione.md` riguarda il **vecchio set**: storico, da rifare.
+
 Repo unica (dataset + riconoscimento), GitHub privato `ClaudioNuncibello/pokemon-card-recognition`. B1 (retrieval DINOv2
 congelato) implementato con parametri; configurazione vincente sul sintetico = DINOv2-small 448x322, galleria a prototipi,
 centratura, bianchimento 1.0. **Mancano le foto reali**, quindi nessuna stima onesta della qualità.
@@ -12,9 +18,9 @@ centratura, bianchimento 1.0. **Mancano le foto reali**, quindi nessuna stima on
 ## Contesto del progetto (non ovvio dal codice)
 - Demo su visore Meta: i marker danno il contorno della carta, quindi in produzione l'input è un **crop frontale
   raddrizzato** (con possibile 180°). La demo usa solo poche carte che l'utente possiede, ma il codice resta
-  generale su tutto il set (91 carte, 58 classi): niente casi speciali per la demo. L'obiettivo è massimizzare i
+  generale su tutto il set (vecchio set: 91 carte, 58 classi; nuovo: 124 carte, 68 classi): niente casi speciali per la demo. L'obiettivo è massimizzare i
   risultati sulle foto reali di quelle poche carte.
-- Carte non olografiche del set (Common/Uncommon): 48 (40 Pokémon, 7 `none`, 1 Oggetto: Barella Notturna). Gli altri
+- (Vecchio set) Carte non olografiche (Common/Uncommon): 48 (40 Pokémon, 7 `none`, 1 Oggetto: Barella Notturna). Gli altri
   Oggetti sono ACE SPEC olografici. L'utente ha considerato di usare solo non olografiche (~20 carte, meglio intere
   linee evolutive: Zubat/Golbat/Crobat, Duskull/Dusclops/Dusknoir, Rowlet/Dartrix/Decidueye, sono le coppie più confuse).
 - Decisione dell'utente: non mappare le carte fuori demo su "nessuno"; codice pulito su tutto il set.
