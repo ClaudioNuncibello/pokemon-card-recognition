@@ -1,0 +1,1315 @@
+{
+ "0019": {
+  "nome": "Rattata",
+  "carte": [
+   "me03-60"
+  ],
+  "ps": 40,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Riduttore",
+    "danno": 30,
+    "effetto": "Questo Pokémon infligge anche 10 danni a se stesso."
+   }
+  ]
+ },
+ "0020": {
+  "nome": "Raticate",
+  "carte": [
+   "me03-61",
+   "me03-99"
+  ],
+  "ps": 90,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Raschiare",
+    "danno": 20,
+    "effetto": "Prima di infliggere danni, scarta tutte le carte Oggetto Pokémon dal Pokémon attivo del tuo avversario."
+   },
+   {
+    "nome": "Incisivi Ritorsivi",
+    "danno": "40×",
+    "effetto": "Questo attacco infligge 40 danni per ogni segnalino danno presente sui Rattata nella tua panchina."
+   }
+  ]
+ },
+ "0035": {
+  "nome": "Clefairy",
+  "carte": [
+   "me03-30",
+   "me03-94"
+  ],
+  "ps": 70,
+  "tipo": "Psico",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Sonoqui",
+    "danno": null,
+    "effetto": "Sostituisci uno dei Pokémon nella panchina del tuo avversario con il suo Pokémon in posizione attiva."
+   },
+   {
+    "nome": "Tonfo",
+    "danno": 30,
+    "effetto": null
+   }
+  ]
+ },
+ "0036": {
+  "nome": "Mega Clefable-ex",
+  "carte": [
+   "me03-31",
+   "me03-103",
+   "me03-119"
+  ],
+  "ps": 320,
+  "tipo": "Psico",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Lune Cadenti",
+    "danno": "120+",
+    "effetto": "Puoi scartare fino a quattro carte Energia dalla tua mano e questo attacco infligge 40 danni in più per ogni carta che hai scartato in questo modo."
+   }
+  ]
+ },
+ "0052": {
+  "nome": "Meowth-ex",
+  "carte": [
+   "me03-62",
+   "me03-107",
+   "me03-121"
+  ],
+  "ps": 170,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Ritiracoda",
+    "danno": 60,
+    "effetto": "Riprendi in mano questo Pokémon e tutte le carte a esso assegnate."
+   }
+  ]
+ },
+ "0086": {
+  "nome": "Seel",
+  "carte": [
+   "me03-18"
+  ],
+  "ps": 80,
+  "tipo": "Acqua",
+  "debolezza": "Lampo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Spruzzapioggia",
+    "danno": 10,
+    "effetto": null
+   },
+   {
+    "nome": "Schizzi d'Onda",
+    "danno": 30,
+    "effetto": null
+   }
+  ]
+ },
+ "0087": {
+  "nome": "Dewgong",
+  "carte": [
+   "me03-19"
+  ],
+  "ps": 130,
+  "tipo": "Acqua",
+  "debolezza": "Lampo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Schizzi d'Onda",
+    "danno": 60,
+    "effetto": null
+   }
+  ]
+ },
+ "0092": {
+  "nome": "Gastly",
+  "carte": [
+   "me03-48"
+  ],
+  "ps": 70,
+  "tipo": "Oscurità",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Attacco a Sorpresa",
+    "danno": 30,
+    "effetto": "Lancia una moneta. Se esce croce, questo attacco non ha effetto."
+   }
+  ]
+ },
+ "0093": {
+  "nome": "Haunter",
+  "carte": [
+   "me03-49"
+  ],
+  "ps": 100,
+  "tipo": "Oscurità",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Infestare",
+    "danno": null,
+    "effetto": "Metti tre segnalini danno sul Pokémon attivo del tuo avversario."
+   }
+  ]
+ },
+ "0094": {
+  "nome": "Gengar",
+  "carte": [
+   "me03-50"
+  ],
+  "ps": 130,
+  "tipo": "Oscurità",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Sollevamente",
+    "danno": "10+",
+    "effetto": "Questo attacco infligge 30 danni in più per ogni Pokémon nella panchina del tuo avversario."
+   }
+  ]
+ },
+ "0120": {
+  "nome": "Staryu",
+  "carte": [
+   "me03-20"
+  ],
+  "ps": 70,
+  "tipo": "Acqua",
+  "debolezza": "Lampo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Pistolacqua",
+    "danno": 20,
+    "effetto": null
+   }
+  ]
+ },
+ "0121": {
+  "nome": "Mega Starmie-ex",
+  "carte": [
+   "me03-21",
+   "me03-102",
+   "me03-118"
+  ],
+  "ps": 330,
+  "tipo": "Acqua",
+  "debolezza": "Lampo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Colpogetto",
+    "danno": 120,
+    "effetto": "Questo attacco infligge anche 50 danni a uno dei Pokémon nella panchina del tuo avversario. Non applicare debolezza e resistenza ai Pokémon in panchina."
+   },
+   {
+    "nome": "Nebularaggio",
+    "danno": 210,
+    "effetto": "I danni di questo attacco non sono influenzati dalla debolezza o dalla resistenza, o da alcun effetto presente sul Pokémon attivo del tuo avversario."
+   }
+  ]
+ },
+ "0131": {
+  "nome": "Lapras-ex",
+  "carte": [
+   "me03-22"
+  ],
+  "ps": 210,
+  "tipo": "Acqua",
+  "debolezza": "Lampo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Idrovirata",
+    "danno": "30×",
+    "effetto": "Questo attacco infligge 30 danni per ogni Energia {W} assegnata a questo Pokémon. Scambia questo Pokémon con uno nella tua panchina."
+   },
+   {
+    "nome": "Surf",
+    "danno": 140,
+    "effetto": null
+   }
+  ]
+ },
+ "0143": {
+  "nome": "Snorlax",
+  "carte": [
+   "me03-63"
+  ],
+  "ps": 160,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Ghiottone",
+    "danno": null,
+    "effetto": "Lancia una moneta finché non esce croce. Cerca nel tuo mazzo un numero di Energie base uguale o inferiore al numero di volte in cui è uscito testa e assegnale a questo Pokémon. Poi rimischia il tuo mazzo."
+   },
+   {
+    "nome": "Collassare",
+    "danno": 160,
+    "effetto": "Questo Pokémon viene addormentato."
+   }
+  ]
+ },
+ "0167": {
+  "nome": "Spinarak",
+  "carte": [
+   "me03-1"
+  ],
+  "ps": 60,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Tela Appiccicosa",
+    "danno": 10,
+    "effetto": "Durante il prossimo turno del tuo avversario, il Pokémon difensore non può ritirarsi."
+   }
+  ]
+ },
+ "0168": {
+  "nome": "Ariados",
+  "carte": [
+   "me03-2"
+  ],
+  "ps": 110,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Velenanello",
+    "danno": 50,
+    "effetto": "Il Pokémon attivo del tuo avversario viene avvelenato. Durante il prossimo turno del tuo avversario, quel Pokémon non può ritirarsi."
+   }
+  ]
+ },
+ "0227": {
+  "nome": "Mega Skarmory-ex",
+  "carte": [
+   "me03-55",
+   "me03-106"
+  ],
+  "ps": 260,
+  "tipo": "Metallo",
+  "debolezza": "Lampo",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Squarcio Sonico",
+    "danno": null,
+    "effetto": "Rimischia tutte le Energie assegnate a questo Pokémon nel tuo mazzo e questo attacco infligge 220 danni a uno dei Pokémon del tuo avversario. Non applicare debolezza e resistenza ai Pokémon in panchina."
+   }
+  ]
+ },
+ "0299": {
+  "nome": "Nosepass",
+  "carte": [
+   "me03-37"
+  ],
+  "ps": 90,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Massi Rotolanti",
+    "danno": 40,
+    "effetto": null
+   }
+  ]
+ },
+ "0303": {
+  "nome": "Mawile",
+  "carte": [
+   "me03-32"
+  ],
+  "ps": 110,
+  "tipo": "Psico",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Divoratore Doppio",
+    "danno": "60×",
+    "effetto": "Scarta fino a due carte Energia dalla tua mano e questo attacco infligge 60 danni per ogni carta che hai scartato in questo modo."
+   }
+  ]
+ },
+ "0403": {
+  "nome": "Shinx",
+  "carte": [
+   "me03-26"
+  ],
+  "ps": 70,
+  "tipo": "Lampo",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Doppio Graffio",
+    "danno": "10×",
+    "effetto": "Lancia due volte una moneta. Questo attacco infligge 10 danni ogni volta che esce testa."
+   }
+  ]
+ },
+ "0404": {
+  "nome": "Luxio",
+  "carte": [
+   "me03-27"
+  ],
+  "ps": 90,
+  "tipo": "Lampo",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Shock Statico",
+    "danno": 40,
+    "effetto": null
+   }
+  ]
+ },
+ "0405": {
+  "nome": "Luxray",
+  "carte": [
+   "me03-28"
+  ],
+  "ps": 150,
+  "tipo": "Lampo",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Offensiva Continua",
+    "danno": "70×",
+    "effetto": "Questo attacco infligge 70 danni per ogni carta Premio che hai preso."
+   },
+   {
+    "nome": "Supervolt",
+    "danno": 200,
+    "effetto": "Scarta due Energie da questo Pokémon."
+   }
+  ]
+ },
+ "0449": {
+  "nome": "Hippopotas",
+  "carte": [
+   "me03-39"
+  ],
+  "ps": 100,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Turbosabbia",
+    "danno": 10,
+    "effetto": "Durante il prossimo turno del tuo avversario, se il Pokémon difensore prova a usare un attacco, il tuo avversario lancia una moneta. Se esce croce, quell'attacco non ha luogo."
+   },
+   {
+    "nome": "Morso",
+    "danno": 60,
+    "effetto": null
+   }
+  ]
+ },
+ "0450": {
+  "nome": "Hippowdon",
+  "carte": [
+   "me03-40"
+  ],
+  "ps": 150,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Espellivortice",
+    "danno": 80,
+    "effetto": "Se hai giocato Tarragon dalla tua mano durante questo turno, scarta le prime tre carte del mazzo del tuo avversario."
+   },
+   {
+    "nome": "Impatto Pesante",
+    "danno": 130,
+    "effetto": null
+   }
+  ]
+ },
+ "0451": {
+  "nome": "Skorupi",
+  "carte": [
+   "me03-51"
+  ],
+  "ps": 80,
+  "tipo": "Oscurità",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Velenpuntura",
+    "danno": 20,
+    "effetto": "Il Pokémon attivo del tuo avversario viene avvelenato."
+   }
+  ]
+ },
+ "0452": {
+  "nome": "Drapion",
+  "carte": [
+   "me03-52",
+   "me03-97"
+  ],
+  "ps": 140,
+  "tipo": "Oscurità",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Abbattere",
+    "danno": 60,
+    "effetto": null
+   },
+   {
+    "nome": "Coda Insidiosa",
+    "danno": 100,
+    "effetto": "Questo Pokémon infligge anche 70 danni a se stesso. Il Pokémon attivo del tuo avversario viene paralizzato e avvelenato."
+   }
+  ]
+ },
+ "0476": {
+  "nome": "Probopass",
+  "carte": [
+   "me03-38",
+   "me03-96"
+  ],
+  "ps": 140,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Massi Rotolanti",
+    "danno": 60,
+    "effetto": null
+   },
+   {
+    "nome": "Naso Devastante",
+    "danno": 260,
+    "effetto": "Scarta tre Energie da questo Pokémon."
+   }
+  ]
+ },
+ "0492": {
+  "nome": "Shaymin",
+  "carte": [
+   "me03-3"
+  ],
+  "ps": 70,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Mandafiori",
+    "danno": null,
+    "effetto": "Cerca nel tuo mazzo una carta Energia e assegnala a uno dei Pokémon {G} nella tua panchina. Poi rimischia il tuo mazzo."
+   },
+   {
+    "nome": "Passofoglia",
+    "danno": 30,
+    "effetto": null
+   }
+  ]
+ },
+ "0495": {
+  "nome": "Snivy",
+  "carte": [
+   "me03-4"
+  ],
+  "ps": 70,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Carica Avventata",
+    "danno": 30,
+    "effetto": "Questo Pokémon infligge anche 10 danni a se stesso."
+   }
+  ]
+ },
+ "0496": {
+  "nome": "Servine",
+  "carte": [
+   "me03-5"
+  ],
+  "ps": 100,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Taglio Solare",
+    "danno": 40,
+    "effetto": null
+   }
+  ]
+ },
+ "0497": {
+  "nome": "Serperior",
+  "carte": [
+   "me03-6"
+  ],
+  "ps": 160,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Comando Regale",
+    "danno": "20×",
+    "effetto": "Questo attacco infligge 20 danni per ciascuno dei tuoi Pokémon in gioco."
+   },
+   {
+    "nome": "Avvolgimento Solare",
+    "danno": "100+",
+    "effetto": "Se Incoraggiamento di Rina è nella tua pila degli scarti, questo attacco infligge 150 danni in più."
+   }
+  ]
+ },
+ "0645": {
+  "nome": "Landorus",
+  "carte": [
+   "me03-41"
+  ],
+  "ps": 120,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Tiramassi",
+    "danno": 50,
+    "effetto": "I danni di questo attacco non sono influenzati dalla resistenza."
+   },
+   {
+    "nome": "Avvitapugno",
+    "danno": 120,
+    "effetto": "Prendi un'Energia assegnata a questo Pokémon e aggiungila alle carte che hai in mano."
+   }
+  ]
+ },
+ "0659": {
+  "nome": "Bunnelby",
+  "carte": [
+   "me03-64"
+  ],
+  "ps": 70,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Calcio Esplosivo",
+    "danno": 10,
+    "effetto": null
+   }
+  ]
+ },
+ "0660": {
+  "nome": "Diggersby",
+  "carte": [
+   "me03-65"
+  ],
+  "ps": 150,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Terremoto",
+    "danno": 140,
+    "effetto": "Questo attacco infligge anche 30 danni a ciascuno dei Pokémon nella tua panchina. Non applicare debolezza e resistenza ai Pokémon in panchina."
+   },
+   {
+    "nome": "Bastonata",
+    "danno": 100,
+    "effetto": null
+   }
+  ]
+ },
+ "0661": {
+  "nome": "Fletchling",
+  "carte": [
+   "me03-66"
+  ],
+  "ps": 60,
+  "tipo": "Incolore",
+  "debolezza": "Lampo",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Cinguettio",
+    "danno": null,
+    "effetto": "Cerca nel tuo mazzo fino a due Pokémon con resistenza al tipo {F}, mostrali e aggiungili alle carte che hai in mano. Poi rimischia il tuo mazzo."
+   },
+   {
+    "nome": "Beccata",
+    "danno": 20,
+    "effetto": null
+   }
+  ]
+ },
+ "0662": {
+  "nome": "Fletchinder",
+  "carte": [
+   "me03-13"
+  ],
+  "ps": 90,
+  "tipo": "Fuoco",
+  "debolezza": "Lampo",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Fiammata",
+    "danno": 60,
+    "effetto": null
+   }
+  ]
+ },
+ "0663": {
+  "nome": "Talonflame",
+  "carte": [
+   "me03-14",
+   "me03-91"
+  ],
+  "ps": 150,
+  "tipo": "Fuoco",
+  "debolezza": "Lampo",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Alafiamma",
+    "danno": 110,
+    "effetto": null
+   }
+  ]
+ },
+ "0664": {
+  "nome": "Scatterbug",
+  "carte": [
+   "me03-7"
+  ],
+  "ps": 40,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Rosicchiamento",
+    "danno": 20,
+    "effetto": null
+   }
+  ]
+ },
+ "0665": {
+  "nome": "Spewpa",
+  "carte": [
+   "me03-8",
+   "me03-89"
+  ],
+  "ps": 80,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Nascondino",
+    "danno": null,
+    "effetto": "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon."
+   }
+  ]
+ },
+ "0666": {
+  "nome": "Vivillon",
+  "carte": [
+   "me03-9"
+  ],
+  "ps": 120,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Colposecco",
+    "danno": "60+",
+    "effetto": "Se c'è una carta Stadio in gioco, questo attacco infligge 60 danni in più."
+   }
+  ]
+ },
+ "0676": {
+  "nome": "Furfrou",
+  "carte": [
+   "me03-67"
+  ],
+  "ps": 90,
+  "tipo": "Incolore",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Sfoltimano",
+    "danno": null,
+    "effetto": "Scarta delle carte a caso dalla mano del tuo avversario fino a lasciarlo con cinque carte in mano."
+   },
+   {
+    "nome": "Bottintesta",
+    "danno": 30,
+    "effetto": null
+   }
+  ]
+ },
+ "0677": {
+  "nome": "Espurr",
+  "carte": [
+   "me03-33",
+   "me03-95"
+  ],
+  "ps": 60,
+  "tipo": "Psico",
+  "debolezza": "Oscurità",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Pausa",
+    "danno": null,
+    "effetto": "Cura questo Pokémon da 20 danni."
+   },
+   {
+    "nome": "Fuggi Fuggi",
+    "danno": 10,
+    "effetto": null
+   }
+  ]
+ },
+ "0678": {
+  "nome": "Meowstic",
+  "carte": [
+   "me03-34"
+  ],
+  "ps": 100,
+  "tipo": "Psico",
+  "debolezza": "Oscurità",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Sconcerto",
+    "danno": null,
+    "effetto": "Il Pokémon attivo del tuo avversario viene confuso."
+   },
+   {
+    "nome": "Psichico",
+    "danno": "30+",
+    "effetto": "Questo attacco infligge 30 danni in più per ogni Energia assegnata al Pokémon attivo del tuo avversario."
+   }
+  ]
+ },
+ "0679": {
+  "nome": "Honedge",
+  "carte": [
+   "me03-56"
+  ],
+  "ps": 70,
+  "tipo": "Metallo",
+  "debolezza": "Fuoco",
+  "resistenza": "Erba",
+  "mosse": [
+   {
+    "nome": "Taglio",
+    "danno": 10,
+    "effetto": null
+   }
+  ]
+ },
+ "0680": {
+  "nome": "Doublade",
+  "carte": [
+   "me03-57",
+   "me03-98"
+  ],
+  "ps": 100,
+  "tipo": "Metallo",
+  "debolezza": "Fuoco",
+  "resistenza": "Erba",
+  "mosse": [
+   {
+    "nome": "Spade Belliche",
+    "danno": "60×",
+    "effetto": "Mostra un numero qualsiasi di Honedge, Doublade e Aegislash che hai in mano e questo attacco infligge 60 danni per ogni carta che hai mostrato in questo modo."
+   }
+  ]
+ },
+ "0681": {
+  "nome": "Aegislash",
+  "carte": [
+   "me03-58"
+  ],
+  "ps": 150,
+  "tipo": "Metallo",
+  "debolezza": "Fuoco",
+  "resistenza": "Erba",
+  "mosse": [
+   {
+    "nome": "Lacerazione",
+    "danno": 80,
+    "effetto": null
+   },
+   {
+    "nome": "Lacerametallo",
+    "danno": 230,
+    "effetto": "Durante il tuo prossimo turno, questo Pokémon non può usare attacchi."
+   }
+  ]
+ },
+ "0682": {
+  "nome": "Spritzee",
+  "carte": [
+   "me03-35"
+  ],
+  "ps": 70,
+  "tipo": "Psico",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Profumino",
+    "danno": null,
+    "effetto": "Cura uno dei tuoi Pokémon da 30 danni."
+   },
+   {
+    "nome": "Carica",
+    "danno": 10,
+    "effetto": null
+   }
+  ]
+ },
+ "0683": {
+  "nome": "Aromatisse",
+  "carte": [
+   "me03-36"
+  ],
+  "ps": 120,
+  "tipo": "Psico",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Assorbibacio",
+    "danno": 50,
+    "effetto": "Cura questo Pokémon da 30 danni."
+   }
+  ]
+ },
+ "0688": {
+  "nome": "Binacle",
+  "carte": [
+   "me03-42"
+  ],
+  "ps": 80,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Pescata Doppia",
+    "danno": null,
+    "effetto": "Pesca due carte."
+   },
+   {
+    "nome": "Graffio",
+    "danno": 30,
+    "effetto": null
+   }
+  ]
+ },
+ "0689": {
+  "nome": "Barbaracle",
+  "carte": [
+   "me03-43"
+  ],
+  "ps": 130,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Martello",
+    "danno": 80,
+    "effetto": null
+   }
+  ]
+ },
+ "0696": {
+  "nome": "Tyrunt",
+  "carte": [
+   "me03-44"
+  ],
+  "ps": 100,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Tutte le Furie",
+    "danno": "20×",
+    "effetto": "Questo attacco infligge 20 danni per ogni segnalino danno presente su questo Pokémon."
+   }
+  ]
+ },
+ "0697": {
+  "nome": "Tyrantrum",
+  "carte": [
+   "me03-45"
+  ],
+  "ps": 180,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Scombussolare",
+    "danno": 160,
+    "effetto": "Lancia una moneta finché non esce croce. Ogni volta che esce testa, scarta la prima carta del mazzo del tuo avversario."
+   }
+  ]
+ },
+ "0698": {
+  "nome": "Amaura",
+  "carte": [
+   "me03-23"
+  ],
+  "ps": 100,
+  "tipo": "Acqua",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Ventogelato",
+    "danno": 50,
+    "effetto": "Il Pokémon attivo del tuo avversario viene addormentato."
+   }
+  ]
+ },
+ "0699": {
+  "nome": "Aurorus",
+  "carte": [
+   "me03-24",
+   "me03-92"
+  ],
+  "ps": 170,
+  "tipo": "Acqua",
+  "debolezza": "Metallo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Freddo Glaciale",
+    "danno": 150,
+    "effetto": "Durante il prossimo turno del tuo avversario, il Pokémon difensore non può usare attacchi."
+   }
+  ]
+ },
+ "0701": {
+  "nome": "Hawlucha",
+  "carte": [
+   "me03-46"
+  ],
+  "ps": 70,
+  "tipo": "Lotta",
+  "debolezza": "Psico",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Calcio Vendicativo",
+    "danno": "30+",
+    "effetto": "Se i Pokémon nella tua panchina hanno dei segnalini danno, questo attacco infligge 60 danni in più."
+   }
+  ]
+ },
+ "0702": {
+  "nome": "Dedenne",
+  "carte": [
+   "me03-29",
+   "me03-93"
+  ],
+  "ps": 70,
+  "tipo": "Lampo",
+  "debolezza": "Lotta",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Codageneratore",
+    "danno": null,
+    "effetto": "Scegli un numero di carte Energia base {L} dalla tua pila degli scarti uguale o inferiore al numero di Energie assegnate ai Pokémon del tuo avversario e assegnale ai tuoi Pokémon {L} nel modo che preferisci."
+   },
+   {
+    "nome": "Tuonoshock",
+    "danno": 30,
+    "effetto": "Lancia una moneta. Se esce testa, il Pokémon attivo del tuo avversario viene paralizzato."
+   }
+  ]
+ },
+ "0707": {
+  "nome": "Klefki",
+  "carte": [
+   "me03-59"
+  ],
+  "ps": 70,
+  "tipo": "Metallo",
+  "debolezza": "Fuoco",
+  "resistenza": "Erba",
+  "mosse": [
+   {
+    "nome": "Lucchetto Mnemonico",
+    "danno": 30,
+    "effetto": "Scegli un attacco del Pokémon attivo del tuo avversario. Durante il prossimo turno del tuo avversario, quel Pokémon non potrà utilizzarlo."
+   }
+  ]
+ },
+ "0717": {
+  "nome": "Yveltal-ex",
+  "carte": [
+   "me03-53",
+   "me03-105"
+  ],
+  "ps": 210,
+  "tipo": "Oscurità",
+  "debolezza": "Lampo",
+  "resistenza": "Lotta",
+  "mosse": [
+   {
+    "nome": "Distruggianima",
+    "danno": null,
+    "effetto": "Metti KO ciascuno dei Pokémon del tuo avversario che ha 50 PS o meno rimanenti."
+   },
+   {
+    "nome": "Colpo Ombra",
+    "danno": 210,
+    "effetto": "Durante il tuo prossimo turno, questo Pokémon non può usare Colpo Ombra."
+   }
+  ]
+ },
+ "0718": {
+  "nome": "Mega Zygarde-ex",
+  "carte": [
+   "me03-47",
+   "me03-104",
+   "me03-120",
+   "me03-124"
+  ],
+  "ps": 310,
+  "tipo": "Lotta",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Onda Gaia",
+    "danno": 200,
+    "effetto": "Durante il prossimo turno del tuo avversario, questo Pokémon subisce 30 danni in meno dagli attacchi, dopo aver applicato debolezza e resistenza."
+   },
+   {
+    "nome": "Tabula Zero",
+    "danno": null,
+    "effetto": "Per ciascuno dei Pokémon del tuo avversario, lancia una moneta. Se esce testa, questo attacco infligge 150 danni a quel Pokémon. Non applicare debolezza e resistenza ai Pokémon in panchina."
+   }
+  ]
+ },
+ "0721": {
+  "nome": "Volcanion",
+  "carte": [
+   "me03-25"
+  ],
+  "ps": 130,
+  "tipo": "Acqua",
+  "debolezza": "Lampo",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Forza",
+    "danno": 50,
+    "effetto": null
+   },
+   {
+    "nome": "Forzavapore",
+    "danno": "90×",
+    "effetto": "Lancia una moneta per ogni Energia {W} assegnata a questo Pokémon. Questo attacco infligge 90 danni ogni volta che esce testa."
+   }
+  ]
+ },
+ "0722": {
+  "nome": "Rowlet",
+  "carte": [
+   "me03-10",
+   "me03-90"
+  ],
+  "ps": 80,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Trovamico",
+    "danno": null,
+    "effetto": "Cerca nel tuo mazzo un Pokémon, mostralo e aggiungilo alle carte che hai in mano. Poi rimischia il tuo mazzo."
+   },
+   {
+    "nome": "Azione",
+    "danno": 30,
+    "effetto": null
+   }
+  ]
+ },
+ "0723": {
+  "nome": "Dartrix",
+  "carte": [
+   "me03-11"
+  ],
+  "ps": 100,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Fogliame",
+    "danno": 20,
+    "effetto": null
+   },
+   {
+    "nome": "Colpo di Piuma",
+    "danno": null,
+    "effetto": "Scarta tutte le Energie da questo Pokémon e questo attacco infligge 90 danni a uno dei Pokémon del tuo avversario. Non applicare debolezza e resistenza ai Pokémon in panchina."
+   }
+  ]
+ },
+ "0724": {
+  "nome": "Decidueye-ex",
+  "carte": [
+   "me03-12",
+   "me03-100"
+  ],
+  "ps": 320,
+  "tipo": "Erba",
+  "debolezza": "Fuoco",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Freccia Dirompente",
+    "danno": 240,
+    "effetto": "Scarta un'Energia dal Pokémon attivo del tuo avversario."
+   }
+  ]
+ },
+ "0757": {
+  "nome": "Salandit",
+  "carte": [
+   "me03-15"
+  ],
+  "ps": 70,
+  "tipo": "Fuoco",
+  "debolezza": "Acqua",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Artigli Infuocati",
+    "danno": 20,
+    "effetto": null
+   }
+  ]
+ },
+ "0758": {
+  "nome": "Salazzle-ex",
+  "carte": [
+   "me03-16",
+   "me03-101"
+  ],
+  "ps": 260,
+  "tipo": "Fuoco",
+  "debolezza": "Acqua",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Congiura",
+    "danno": null,
+    "effetto": "Cerca nel tuo mazzo fino a due carte e aggiungile a quelle che hai in mano. Poi rimischia il tuo mazzo."
+   },
+   {
+    "nome": "Unghie Fatali",
+    "danno": 100,
+    "effetto": "Il Pokémon attivo del tuo avversario viene bruciato e avvelenato. Scambia questo Pokémon con uno nella tua panchina."
+   }
+  ]
+ },
+ "0776": {
+  "nome": "Turtonator",
+  "carte": [
+   "me03-17"
+  ],
+  "ps": 120,
+  "tipo": "Fuoco",
+  "debolezza": "Acqua",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Alitorovente",
+    "danno": "80+",
+    "effetto": "Lancia una moneta. Se esce testa, questo attacco infligge 80 danni in più."
+   }
+  ]
+ },
+ "1002": {
+  "nome": "Chien-Pao",
+  "carte": [
+   "me03-54"
+  ],
+  "ps": 120,
+  "tipo": "Oscurità",
+  "debolezza": "Erba",
+  "resistenza": null,
+  "mosse": [
+   {
+    "nome": "Mitragliare",
+    "danno": 20,
+    "effetto": "Puoi scambiare questo Pokémon con uno nella tua panchina."
+   },
+   {
+    "nome": "Lama Ascendente",
+    "danno": "80+",
+    "effetto": "Se il Pokémon attivo del tuo avversario è un Pokémon-ex, questo attacco infligge 80 danni in più."
+   }
+  ]
+ }
+}
