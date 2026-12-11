@@ -73,7 +73,17 @@ riconoscimento/         script di riconoscimento (si lanciano dalla radice: venv
   evaluate.py           valutazione comune di B1-B3
   train.py              baseline B2 e B3                [da creare]
   predict.py            inferenza con soglia di rifiuto [da creare]
+avversario/             lotta 1 contro 1 e avversario LLM locale (venv proprio: avversario/venv)
 ```
+
+## Avversario (`avversario/`, dettagli in `avversario/README.md`)
+- Lotta 1 contro 1 tra le due carte riconosciute; l'avversario è un LLM locale sul Mac (Qwen3-8B Q4_K_M da
+  HuggingFace, llama-cpp-python su Metal), senza fine-tuning. Due chiamate: scelta a bassa temperatura con
+  `move_id` vincolato da JSON schema (enum), commento a temperatura alta.
+- **L'aritmetica sta solo in `lotta.py`** (danni, debolezze, PS, KO): l'LLM riceve i numeri già calcolati.
+- `pokemon.json` copre **esattamente** le 67 classi Pokémon / 91 carte di `cards.csv` (dati TCGdex in italiano,
+  verificati da `scarica_pokemon.py`): niente Pokémon in più o in meno.
+- Stile: codice minimale, niente fallback né rami di riparazione, molti `assert` per fallire subito.
 
 ## Convenzioni per l'agente
 - Rispondi e commenta il codice **in italiano**. L'utente viene soprattutto dal C++ e conosce poco Python:
