@@ -38,7 +38,7 @@ Componenti:
 - **Riconoscimento della carta**: il visore ritaglia la carta dal riquadro usando la camera e manda il
   ritaglio al classificatore sul portatile. La classificazione avviene una volta, quando la carta viene
   appoggiata, e restituisce il Pokémon (id Pokédex). Si parte dal lavoro già presente in questa repo
-  (`riconoscimento/`, dataset in `riconoscimento/data/` e `riconoscimento/dataset/`, stato in `.claude/HANDOFF.md`). Sul portatile si
+  (`riconoscimento/`, dataset in `riconoscimento/data/` e `riconoscimento/dataset/`, risultati in `.claude/valutazione.md`). Sul portatile si
   può usare un modello più potente di DINOv2-S.
 - **Avversario e regole della lotta** (`avversario/`, già esistente, dettagli in
   `avversario/README.md`): un modulo separato e sostituibile, con un membro del gruppo come
