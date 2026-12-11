@@ -17,7 +17,7 @@ In entrambi i casi poi scarica le immagini in <out>/<card_id>.png e scrive <out>
 `name` = nome nella lingua scelta.
 
 Esempio (set Megaevoluzione - Equilibrio Perfetto, sigla POR):
-    python dataset/fetch_tcgdex.py --out data/raw/me03_it --tcgdex-set me03
+    python riconoscimento/dataset/fetch_tcgdex.py --out riconoscimento/data/raw/me03_it --tcgdex-set me03
 """
 import argparse
 import csv
@@ -87,7 +87,7 @@ def costruisci_righe(set_id, lista_carte, lang):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--src", help="(opzionale) cartella con un cards.csv già etichettato; se manca, lo costruisce dall'API")
-    ap.add_argument("--out", required=True, help="cartella di output (es. data/raw/me03_it)")
+    ap.add_argument("--out", required=True, help="cartella di output (es. riconoscimento/data/raw/me03_it)")
     ap.add_argument("--tcgdex-set", required=True, help="id del set su TCGdex (es. me03)")
     ap.add_argument("--lang", default="it", help="lingua (default: it)")
     ap.add_argument("--force", action="store_true", help="sovrascrive un cards.csv già esistente in --out")

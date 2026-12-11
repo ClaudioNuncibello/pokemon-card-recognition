@@ -42,7 +42,7 @@ from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms
 from transformers import AutoModel
 
-RADICE = Path(__file__).resolve().parent.parent        # cartella della repo
+RADICE = Path(__file__).resolve().parent               # cartella riconoscimento/
 BASE_DATI = RADICE / "data" / "aug" / "me03"
 CARTE_PULITE = RADICE / "data" / "raw" / "me03_it"
 FOTO_REALI = RADICE / "data" / "real"

@@ -3,7 +3,7 @@
 scarica_pokemon.py - scarica da TCGdex (in italiano) i dati di lotta delle carte Pokémon del dataset
 e scrive avversario/pokemon.json.
 
-Le carte sono quelle di data/raw/me03_it/cards.csv con supertype "Pokémon": nessuna in più, nessuna in meno.
+Le carte sono quelle di riconoscimento/data/raw/me03_it/cards.csv con supertype "Pokémon": nessuna in più, nessuna in meno.
 Il file ha una voce per classe del dataset (id Pokédex a 4 cifre, come le cartelle: "0121"), perché il
 riconoscitore restituisce la classe e non la singola carta. Le carte della stessa classe (versioni rare)
 devono avere dati identici: lo script lo verifica e si ferma se non è così.
@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
-CARDS_CSV = RADICE / "data/raw/me03_it/cards.csv"
+CARDS_CSV = RADICE / "riconoscimento/data/raw/me03_it/cards.csv"
 USCITA = RADICE / "avversario/pokemon.json"
 API = "https://api.tcgdex.net/v2/it/cards/me03-{:03d}"   # TCGdex usa il numero a 3 cifre (me03-028)
 

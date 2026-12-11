@@ -7,7 +7,7 @@ L'avversario è un LLM locale sul Mac (il Quest 3 non può eseguirlo): sceglie l
 
 ```
 pokemon.json        dati di lotta delle 67 classi Pokémon del dataset (91 carte), da TCGdex in italiano
-scarica_pokemon.py  rigenera pokemon.json a partire da data/raw/me03_it/cards.csv
+scarica_pokemon.py  rigenera pokemon.json a partire da riconoscimento/data/raw/me03_it/cards.csv
 lotta.py            motore: PS, danni, debolezze, resistenze, turni. Tutta l'aritmetica sta qui
 llm.py              avversario LLM (Qwen3-8B Q4_K_M via llama-cpp-python, Metal) e gioca_turno()
 gioca.py            lotta da terminale contro l'LLM

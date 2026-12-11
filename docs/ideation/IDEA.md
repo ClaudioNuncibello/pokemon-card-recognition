@@ -38,7 +38,7 @@ Componenti:
 - **Riconoscimento della carta**: il visore ritaglia la carta dal riquadro usando la camera e manda il
   ritaglio al classificatore sul portatile. La classificazione avviene una volta, quando la carta viene
   appoggiata, e restituisce il Pokémon (id Pokédex). Si parte dal lavoro già presente in questa repo
-  (`riconoscimento/`, dataset in `data/` e `dataset/`, stato in `.claude/HANDOFF.md`). Sul portatile si
+  (`riconoscimento/`, dataset in `riconoscimento/data/` e `riconoscimento/dataset/`, stato in `.claude/HANDOFF.md`). Sul portatile si
   può usare un modello più potente di DINOv2-S.
 - **Avversario e regole della lotta** (`avversario/`, già esistente, dettagli in
   `avversario/README.md`): un modulo separato e sostituibile, con un membro del gruppo come
@@ -96,7 +96,7 @@ Dettagli e fonti in `docs/ideation/RESEARCH-mr-card-game.md` (verificato l'11/12
 - **Lavoro esistente in questa repo**:
   - dataset sorgente di 124 carte e 68 classi;
   - baseline di retrieval con DINOv2-S, valutata solo sul set precedente;
-  - 290 screenshot dal Quest 3 in `data/real/`;
+  - 290 screenshot dal Quest 3 in `riconoscimento/data/real/`;
   - modulo `avversario/` funzionante da terminale e via server HTTP: su un M3 Pro un turno
     dell'avversario richiede circa 3–4 s.
 
@@ -106,7 +106,7 @@ Dettagli e fonti in `docs/ideation/RESEARCH-mr-card-game.md` (verificato l'11/12
 
 1. Il ritaglio della carta preso dalla camera del visore, nel riquadro virtuale, si classifica bene
    nelle condizioni dell'aula: luce, riflessi, carte olografiche, carta a testa in giù. Verifica: gli
-   screenshot del Quest 3 in `data/real/` e i ritagli presi dall'app, usati solo come test. Le
+   screenshot del Quest 3 in `riconoscimento/data/real/` e i ritagli presi dall'app, usati solo come test. Le
    augmentation del dataset vanno generate imitando questi ritagli. Da verificare anche quanto gli
    screenshot del visore somigliano alle immagini che l'app riceve dalla Passthrough Camera API.
 2. Visore e portatile comunicano in modo affidabile nell'aula d'esame, per esempio con un hotspot del

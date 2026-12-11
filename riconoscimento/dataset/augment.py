@@ -9,8 +9,8 @@ da tavolo uniformi; una parte delle carte è a testa in giù (carta dell'avversa
 NON si fa il flip orizzontale: testo e disegno specchiati non esistono nella realtà.
 
 Esempi:
-    python dataset/augment.py --raw data/raw/me03_it --out data/aug/me03 --preview 24   # solo anteprima
-    python dataset/augment.py --raw data/raw/me03_it --out data/aug/me03 --per-card 60
+    python riconoscimento/dataset/augment.py --raw riconoscimento/data/raw/me03_it --out riconoscimento/data/aug/me03 --preview 24   # solo anteprima
+    python riconoscimento/dataset/augment.py --raw riconoscimento/data/raw/me03_it --out riconoscimento/data/aug/me03 --per-card 60
 
 Output (formato torchvision.datasets.ImageFolder):
     <out>/train|val|test/<classe>/<card_id>__<k>.jpg    classe = id Pokédex a 4 cifre ("0006") o "none"

@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-RADICE = Path(__file__).resolve().parent.parent
+RADICE = Path(__file__).resolve().parent
 
 
 def top_k(punteggi, etichette, k):
