@@ -1,7 +1,7 @@
 # avversario
 
 Lotta Pokémon 1 contro 1 tra la carta del giocatore e quella dell'avversario, entrambe riconosciute dal visore.
-L'avversario è un LLM locale sul Mac (il Quest 3 non può eseguirlo): sceglie la mossa e la commenta.
+L'avversario è un LLM locale sul portatile, Mac o PC Windows con GPU AMD (il Quest 3 non può eseguirlo): sceglie la mossa e la commenta.
 
 ## File
 
@@ -9,7 +9,7 @@ L'avversario è un LLM locale sul Mac (il Quest 3 non può eseguirlo): sceglie l
 pokemon.json        dati di lotta delle 67 classi Pokémon del dataset (91 carte), da TCGdex in italiano
 scarica_pokemon.py  rigenera pokemon.json a partire da riconoscimento/data/raw/me03_it/cards.csv
 lotta.py            motore: PS, danni, debolezze, resistenze, turni. Tutta l'aritmetica sta qui
-llm.py              avversario LLM (Qwen3-8B Q4_K_M via llama-cpp-python, Metal) e gioca_turno()
+llm.py              avversario LLM (Qwen3-8B Q4_K_M via llama-cpp-python, Metal o Vulkan) e gioca_turno()
 gioca.py            lotta da terminale contro l'LLM
 server.py           server HTTP per il visore
 ```
@@ -53,14 +53,42 @@ Prove fatte (2026-11-30): 12 scelte su 12 ottimali su 8 lotte casuali (mossa da 
 più dannosa). I commenti hanno ruoli e tono giusti, ma ogni tanto sbagliano un fatto (es. "non ti basta" dopo
 un KO): sono colore, la verità sta sempre negli eventi restituiti dal motore.
 
-## Installazione (Mac Apple Silicon)
+## Installazione
+
+Il codice è lo stesso su entrambi i sistemi: cambia solo il backend GPU con cui si compila llama-cpp-python.
+Al primo avvio `llm.py` scarica da HuggingFace `Qwen/Qwen3-8B-GGUF` / `Qwen3-8B-Q4_K_M.gguf` (~5 GB).
+
+### Mac Apple Silicon (Metal)
 
 ```
 uv venv --python 3.12 avversario/venv
 CMAKE_ARGS="-DGGML_METAL=on" uv pip install --python avversario/venv/bin/python -r avversario/requirements.txt
 ```
 
-Al primo avvio `llm.py` scarica da HuggingFace `Qwen/Qwen3-8B-GGUF` / `Qwen3-8B-Q4_K_M.gguf` (~5 GB).
+### Windows con GPU AMD (Vulkan)
+
+Vulkan funziona con i normali driver AMD Adrenalin, senza ROCm/HIP. Serve:
+
+- GPU AMD con almeno 8 GB di VRAM (modello ~5 GB + contesto 4096). Con meno, abbassare `n_gpu_layers` in `llm.py`;
+- driver AMD Adrenalin aggiornati;
+- Visual Studio 2022 Build Tools con il carico "Sviluppo di applicazioni desktop C++", CMake e Git;
+- [Vulkan SDK](https://vulkan.lunarg.com/sdk/home) di LunarG (l'installer imposta `VULKAN_SDK`; serve `glslc`);
+- `uv`.
+
+Da un "Developer PowerShell for VS 2022", nella radice della repo:
+
+```
+uv venv --python 3.12 avversario\venv
+$env:CMAKE_ARGS = "-DGGML_VULKAN=on"
+uv pip install --python avversario\venv\Scripts\python.exe --no-cache -r avversario\requirements.txt
+```
+
+Per controllare che usi la GPU: con `verbose=True` in `Avversario.__init__` il log deve mostrare
+`ggml_vulkan: Found 1 Vulkan devices` con il nome della scheda AMD e tutti i layer caricati su GPU
+(`offloaded 37/37 layers to GPU`).
+
+Il visore raggiunge il server solo se Windows Defender Firewall consente Python sulle **reti private** (lo chiede
+al primo avvio di `server.py`) e se la Wi-Fi è impostata come rete privata.
 
 ## Uso
 
@@ -68,6 +96,8 @@ Al primo avvio `llm.py` scarica da HuggingFace `Qwen/Qwen3-8B-GGUF` / `Qwen3-8B-
 avversario/venv/bin/python avversario/gioca.py 0405 0121     # tu Luxray, l'LLM Mega Starmie-ex
 avversario/venv/bin/python avversario/server.py --porta 8000
 ```
+
+Su Windows il Python del venv è `avversario\venv\Scripts\python.exe`.
 
 Server (una lotta alla volta):
 
