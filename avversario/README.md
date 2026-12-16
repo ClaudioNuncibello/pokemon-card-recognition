@@ -48,6 +48,8 @@ Per ogni mossa dell'avversario, due chiamate separate:
 
 Il modello non è addestrato. Seed fisso (0). La modalità di ragionamento di Qwen3 è disattivata (`/no_think`).
 Su M3 Pro: caricamento ~6 s, un turno dell'avversario (scelta + commento) ~3-4 s.
+Su Windows 11 con Radeon RX 9060 XT 16 GB (Vulkan): caricamento 3,7 s, un turno 1,9 s in media (min 1,5, max 3,6,
+su 8 turni; il più lento è il primo dopo il caricamento), ~5,3 GB di VRAM usata.
 
 Prove fatte (2026-11-30): 12 scelte su 12 ottimali su 8 lotte casuali (mossa da KO quando c'è, altrimenti la
 più dannosa). I commenti hanno ruoli e tono giusti, ma ogni tanto sbagliano un fatto (es. "non ti basta" dopo
@@ -55,7 +57,7 @@ un KO): sono colore, la verità sta sempre negli eventi restituiti dal motore.
 
 ## Installazione
 
-Il codice è lo stesso su entrambi i sistemi: cambia solo il backend GPU con cui si compila llama-cpp-python.
+Il codice è lo stesso su entrambi i sistemi: cambia solo il backend GPU di llama-cpp-python.
 Al primo avvio `llm.py` scarica da HuggingFace `Qwen/Qwen3-8B-GGUF` / `Qwen3-8B-Q4_K_M.gguf` (~5 GB).
 
 ### Mac Apple Silicon (Metal)
@@ -71,24 +73,45 @@ Vulkan funziona con i normali driver AMD Adrenalin, senza ROCm/HIP. Serve:
 
 - GPU AMD con almeno 8 GB di VRAM (modello ~5 GB + contesto 4096). Con meno, abbassare `n_gpu_layers` in `llm.py`;
 - driver AMD Adrenalin aggiornati;
-- Visual Studio 2022 Build Tools con il carico "Sviluppo di applicazioni desktop C++", CMake e Git;
-- [Vulkan SDK](https://vulkan.lunarg.com/sdk/home) di LunarG (l'installer imposta `VULKAN_SDK`; serve `glslc`);
 - `uv`.
 
-Da un "Developer PowerShell for VS 2022", nella radice della repo:
+Si installa la wheel già compilata con Vulkan. Da PowerShell, nella radice della repo:
+
+```
+uv venv --python 3.12 avversario\venv
+uv pip install --python avversario\venv\Scripts\python.exe --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/vulkan --only-binary llama-cpp-python -r avversario\requirements.txt
+```
+
+Per controllare che usi la GPU: con `verbose=True` in `Avversario.__init__` il log deve mostrare il nome della
+scheda AMD e tutti i layer caricati su GPU (`offloaded 37/37 layers to GPU`). Il numero nella riga
+`ggml_vulkan: Found N Vulkan devices` dipende da quante GPU sono visibili.
+
+Se il PC ha due GPU (es. scheda dedicata e grafica integrata), llama.cpp sceglie comunque la scheda dedicata. Per
+escludere l'altra, prima dell'avvio, nella stessa PowerShell:
+
+```
+$env:GGML_VK_VISIBLE_DEVICES = "0"
+```
+
+`0` è un esempio: il numero giusto della scheda dedicata si vede con `vulkaninfo --summary`.
+
+Il visore raggiunge il server solo se Windows Defender Firewall consente Python sulle **reti private** (lo chiede
+al primo avvio di `server.py`) e se la Wi-Fi è impostata come rete privata.
+
+#### Alternativa: compilare da sorgente (non provata su Windows)
+
+Oltre ai requisiti sopra, solo per questa alternativa servono:
+
+- Visual Studio 2022 Build Tools con il carico "Sviluppo di applicazioni desktop C++", CMake e Git;
+- [Vulkan SDK](https://vulkan.lunarg.com/sdk/home) di LunarG (l'installer imposta `VULKAN_SDK`; serve `glslc`).
+
+Da un "Developer PowerShell for VS 2022", nella radice della repo, al posto dei comandi sopra:
 
 ```
 uv venv --python 3.12 avversario\venv
 $env:CMAKE_ARGS = "-DGGML_VULKAN=on"
 uv pip install --python avversario\venv\Scripts\python.exe --no-cache -r avversario\requirements.txt
 ```
-
-Per controllare che usi la GPU: con `verbose=True` in `Avversario.__init__` il log deve mostrare
-`ggml_vulkan: Found 1 Vulkan devices` con il nome della scheda AMD e tutti i layer caricati su GPU
-(`offloaded 37/37 layers to GPU`).
-
-Il visore raggiunge il server solo se Windows Defender Firewall consente Python sulle **reti private** (lo chiede
-al primo avvio di `server.py`) e se la Wi-Fi è impostata come rete privata.
 
 ## Uso
 
