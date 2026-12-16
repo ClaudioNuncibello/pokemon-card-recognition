@@ -33,7 +33,7 @@ Componenti:
 
 - **App in realtà mista (Unity)**: UI, interazione, modelli 3D, e la lotta come la vede il giocatore.
   Non calcola le regole: mostra gli eventi che riceve dal portatile. È la parte valutata.
-- **Portatile (Mac con Apple Silicon)**: ospita il riconoscimento e l'avversario. Il visore gli parla in
+- **Portatile (Mac con Apple Silicon o PC Windows con GPU AMD)**: ospita il riconoscimento e l'avversario. Il visore gli parla in
   rete.
 - **Riconoscimento della carta**: il visore ritaglia la carta dal riquadro usando la camera e manda il
   ritaglio al classificatore sul portatile. La classificazione avviene una volta, quando la carta viene

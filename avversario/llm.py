@@ -1,6 +1,6 @@
 """
 llm.py - l'avversario: un LLM locale (Qwen3-8B quantizzato Q4_K_M, pesi GGUF da HuggingFace) eseguito con
-llama-cpp-python su Metal. Nessun fine-tuning.
+llama-cpp-python su GPU: Metal su Mac, Vulkan su Windows con GPU AMD. Nessun fine-tuning.
 
 Due chiamate separate per ogni mossa dell'avversario:
 1. scelta: temperatura bassa, output vincolato da un JSON schema in cui move_id è un enum delle mosse
@@ -39,7 +39,7 @@ THINK_VUOTO = "<think>\n\n</think>\n\n"
 
 class Avversario:
     def __init__(self):
-        # n_gpu_layers=-1: tutti i layer su GPU (Metal). La prima volta scarica ~5 GB nella cache di HuggingFace.
+        # n_gpu_layers=-1: tutti i layer su GPU (Metal o Vulkan, secondo come è compilato llama-cpp-python). La prima volta scarica ~5 GB nella cache di HuggingFace.
         self.llm = Llama.from_pretrained(**MODELLO, n_ctx=4096, n_gpu_layers=-1, seed=SEED, verbose=False)
 
     def _chat(self, sistema, utente, **opzioni):
