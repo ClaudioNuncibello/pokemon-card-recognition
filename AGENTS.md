@@ -6,6 +6,8 @@ Meta Quest 3 demo in Unity: a real Pokémon card placed on the table spawns its 
 
 - [IDEA.md](docs/ideation/IDEA.md): read when you need the problem, the vision or what is out of scope.
 
+Before documenting a build from source, check for an official prebuilt package of the pinned version.
+
 ## Git rules
 
 - `main` is protected, admins included: no direct push, no force push, no deletion.
